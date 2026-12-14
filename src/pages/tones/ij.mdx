@@ -1,0 +1,24 @@
+---
+layout: "../../layouts/Entry.astro"
+tag: "/ij"
+fullForm: "inside joke"
+popular: false
+examples: ["Remember that cup?", "There is just something about those fries..."]
+---
+
+import Examples from "../../components/Examples.astro";
+
+The tone indicator **{frontmatter.tag}** is used for messages that are inside jokes.
+
+<br />
+<br />
+
+## Why should I use this?
+
+To communicate that some people might not understand the meaning behind the joke.
+
+<br />
+
+## Examples within messages:
+
+<Examples examples={frontmatter.examples} tag={frontmatter.tag} />
