@@ -1,0 +1,24 @@
+---
+layout: "../../layouts/Entry.astro"
+tag: "/nay"
+fullForm: "not at you"
+popular: false
+examples: ["I wish everyone could chill about it.", "People keep on cutting me off!"]
+---
+
+import Examples from "../../components/Examples.astro";
+
+The tone indicator **{frontmatter.tag}** is used to clarify a message isn't directed at the person reading it.
+
+<br />
+<br />
+
+## Why should I use this?
+
+It helps prevent what you say being taken as personal criticism by mistake.
+
+<br />
+
+## Examples within messages:
+
+<Examples examples={frontmatter.examples} tag={frontmatter.tag} />
