@@ -1,0 +1,18 @@
+---
+layout: "../../layouts/Entry.astro"
+tag: "/pi"
+fullForm: "pun intended"
+popular: false
+examples: ["wow, that scarecrow is outstanding in his field!"]
+---
+
+import Examples from "../../components/Examples.astro";
+
+The tone indicator **{frontmatter.tag}** is used when you write a pun and intended to do so.
+
+<br />
+<br />
+
+## Examples within messages:
+
+<Examples examples={frontmatter.examples} tag={frontmatter.tag} />

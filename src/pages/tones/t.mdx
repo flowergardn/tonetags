@@ -1,0 +1,18 @@
+---
+layout: "../../layouts/Entry.astro"
+tag: "/t"
+fullForm: "teasing"
+popular: false
+examples: ["Are you sure it was just a hunch?", "I've never seen you do that"]
+---
+
+import Examples from "../../components/Examples.astro";
+
+The tone indicator **{frontmatter.tag}** is used for messages that tease someone or something.
+
+<br />
+<br />
+
+## Examples within messages:
+
+<Examples examples={frontmatter.examples} tag={frontmatter.tag} />
