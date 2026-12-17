@@ -4,7 +4,7 @@ import type {  APIRoute } from "astro";
 type Frontmatter = IToneTag["frontmatter"];
 
 interface MarkdownData {
-  frontmatter: Record<string, Frontmatter>;
+  frontmatter: Frontmatter
   url: string;
   file: string;
 }
@@ -14,11 +14,14 @@ export const GET: APIRoute = async () => {
 
   const tonetags = Object.keys(data).map((key) => {
     const { frontmatter } = data[key as keyof typeof data] as MarkdownData;
+
+    const examples = frontmatter.examples.map((e) => `${e} ${frontmatter.tag}`)
+
     return {
       tag: frontmatter.tag,
       fullForm: frontmatter.fullForm,
       popular: frontmatter.popular,
-      examples: frontmatter.examples,
+      examples,
       draft: frontmatter.draft || false,
     };
   });
